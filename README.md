@@ -11,15 +11,32 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 - 🔭 Currently building **[Aurum](https://github.com/ParsaEynali/Aurum)** — a luxury café & patisserie full-stack app
 - 🌱 Deep in **Flask, SQLAlchemy and vanilla JavaScript**
 - 💬 Ask me about **Python, Telegram bots, or the perfect espresso**
+- ⚡ Fun fact: my best ideas arrive exactly when the espresso machine is warming up
 
 ## 🚀 Featured projects
+
+<div align="center">
+
+<a href="https://github.com/ParsaEynali/Aurum">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ParsaEynali&repo=Aurum&theme=github_dark&hide_border=true&bg_color=0D1117" alt="Aurum" />
+</a>
+<a href="https://github.com/ParsaEynali/ideal">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ParsaEynali&repo=ideal&theme=github_dark&hide_border=true&bg_color=0D1117" alt="Fotogram" />
+</a>
+
+<a href="https://github.com/ParsaEynali/PazePasswordGenerator">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ParsaEynali&repo=PazePasswordGenerator&theme=github_dark&hide_border=true&bg_color=0D1117" alt="PazePasswordGenerator" />
+</a>
+<a href="https://github.com/ParsaEynali/LoginPage">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ParsaEynali&repo=LoginPage&theme=github_dark&hide_border=true&bg_color=0D1117" alt="LoginPage" />
+</a>
+
+</div>
 
 | Project | What it is |
 |---|---|
 | ☕ [**Aurum**](https://github.com/ParsaEynali/Aurum) | Luxury café & patisserie full-stack app — Flask + SQLAlchemy, user accounts, AJAX cart, orders, reservations, secret-word-gated admin panel, CI. Started as a pure front-end experience, now a real product. |
-| 🎮 [**victoria_game_bot**](https://github.com/ParsaEynali/victoria_game_bot) | Telegram bot hosting a strategic conquest game — start a gang, wage wars, conquer the world |
-| 🕵️ [**MafiaBot**](https://github.com/ParsaEynali/MafiaBot) | Telegram Mafia game bot |
-| 🔐 [**RepoVault**](https://github.com/ParsaEynali/RepoVault) | Back up and restore your GitHub repositories — source code, issues, releases and project data |
+| 📸 [**Fotogram**](https://github.com/ParsaEynali/ideal) | Instagram-style photo-sharing social network — Flask + SQLAlchemy with stories, likes, comments, follows, DMs and hashtag exploration |
 | 🔑 [**PazePasswordGenerator**](https://github.com/ParsaEynali/PazePasswordGenerator) | Terminal-based password generator in Python |
 | 🎨 [**LoginPage**](https://github.com/ParsaEynali/LoginPage) | Animated purple & white login page — pure HTML/CSS/JS |
 
@@ -27,7 +44,15 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 
 <div align="center">
 
-![](https://github-profile-achievements.vercel.app/?username=ParsaEynali)
+<a href="https://github.com/ParsaEynali?tab=achievements">
+  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/yolo-default.png" alt="YOLO" width="96" />
+  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-default.png" alt="Pull Shark" width="96" />
+  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/quickdraw-default.png" alt="Quickdraw" width="96" />
+</a>
+
+</div>
+
+<div align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=ParsaEynali&theme=discord&no-frame=true&no-bg=true&column=7" width="100%" alt="Trophies" />
 
@@ -37,9 +62,11 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,flask,js,html,css,sqlite,git,github,actions,vscode,linux&perline=11)](https://github.com/ParsaEynali)
+[![My Skills](https://skillicons.dev/icons?i=python,flask,js,html,css,react,reactnative,mongodb,redis,mysql,sqlite,linux,bash,git,github,actions,vscode&perline=9)](https://github.com/ParsaEynali)
 
 </div>
+
+**Also working with:** REST APIs · Jinja2 · Werkzeug auth · CSRF protection · AJAX / polling real-time UI · GitHub Actions CI · Telegram Bot API · responsive mobile-first design
 
 ## 📊 GitHub stats
 
