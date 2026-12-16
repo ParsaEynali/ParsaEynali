@@ -54,7 +54,7 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ParsaEynali&theme=discord&no-frame=true&no-bg=true&column=7" width="100%" alt="Trophies" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ParsaEynali&theme=github_dark&hide_border=true" width="100%" alt="Profile summary" />
 
 </div>
 
@@ -62,11 +62,21 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,flask,js,html,css,react,reactnative,mongodb,redis,mysql,sqlite,linux,bash,git,github,actions,vscode&perline=9)](https://github.com/ParsaEynali)
+[![My Skills](https://skillicons.dev/icons?i=python,flask,js,html,css,react,mongodb,redis,mysql,sqlite,linux,bash,git,github,vscode&perline=8)](https://github.com/ParsaEynali)
 
 </div>
 
-**Also working with:** REST APIs · Jinja2 · Werkzeug auth · CSRF protection · AJAX / polling real-time UI · GitHub Actions CI · Telegram Bot API · responsive mobile-first design
+<div align="center">
+
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat&logo=jinja&logoColor=white)
+![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat&logo=telegram&logoColor=white)
+![Werkzeug Auth](https://img.shields.io/badge/Werkzeug_Auth-000000?style=flat&logo=flask&logoColor=white)
+
+</div>
+
+**Also working with:** REST APIs · CSRF protection · AJAX / polling real-time UI · responsive mobile-first design
 
 ## 📊 GitHub stats
 
@@ -80,7 +90,7 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ParsaEynali&theme=github-compact&hide_border=true&bg_color=0D1117&area=true" width="100%" alt="Contribution graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ParsaEynali&theme=github_dark&hide_border=true&utcOffset=3.5" width="100%" alt="Productive time" />
 </div>
 
 <div align="center">
