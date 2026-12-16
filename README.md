@@ -43,7 +43,6 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 ## 📫 Reach me
 
 [![GitHub](https://img.shields.io/badge/GitHub-ParsaEynali-181717?style=flat&logo=github&logoColor=white)](https://github.com/ParsaEynali)
-[![Website](https://img.shields.io/badge/Web-nfast.ir-d4af37?style=flat)](https://nfast.ir)
 
 ---
 
