@@ -1,6 +1,16 @@
-# Hi, I'm Parsa Eynali 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Parsa%20Eynali&fontSize=44&fontColor=fff&animation=fadeIn&desc=Full-stack%20developer%20%C2%B7%20bot%20builder%20%C2%B7%20coffee%20enthusiast&descSize=17&descAlignY=68" width="100%" />
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&duration=2800&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=Building+things+that+live+on+the+internet;Full-stack+web+apps+%E2%9A%99%EF%B8%8F;Telegram+bots+%F0%9F%A4%96;Coffee-driven+development%2C+literally+%E2%98%95)](https://github.com/ParsaEynali)
+
+</div>
 
 Building things that live on the internet — full-stack web apps, Telegram bots, and tools that solve real problems. Coffee-driven development, literally: my biggest project is a café.
+
+- 🔭 Currently building **[Aurum](https://github.com/ParsaEynali/Aurum)** — a luxury café & patisserie full-stack app
+- 🌱 Deep in **Flask, SQLAlchemy and vanilla JavaScript**
+- 💬 Ask me about **Python, Telegram bots, or the perfect espresso**
 
 ## 🚀 Featured projects
 
@@ -15,34 +25,62 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 
 ## 🏆 GitHub Achievements
 
+<div align="center">
+
 ![](https://github-profile-achievements.vercel.app/?username=ParsaEynali)
+
+<img src="https://github-profile-trophy.vercel.app/?username=ParsaEynali&theme=discord&no-frame=true&no-bg=true&column=7" width="100%" alt="Trophies" />
+
+</div>
 
 ## 🛠 Tech stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat&logo=telegram&logoColor=white)
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=python,flask,js,html,css,sqlite,git,github,actions,vscode,linux&perline=11)](https://github.com/ParsaEynali)
+
+</div>
 
 ## 📊 GitHub stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ParsaEynali&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParsaEynali&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="165" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ParsaEynali&theme=github-dark-blue&hide_border=true&locale=en" alt="GitHub streak" height="165" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ParsaEynali&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParsaEynali&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117" alt="Top languages" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=ParsaEynali&theme=github-dark-blue&hide_border=true&locale=en&background=0D1117" alt="GitHub streak" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ParsaEynali&theme=github-compact&hide_border=true&bg_color=0D1117&area=true" width="100%" alt="Contribution graph" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ParsaEynali/ParsaEynali/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/ParsaEynali/ParsaEynali/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
+  </picture>
+</div>
 
 ## 📫 Reach me
 
-[![GitHub](https://img.shields.io/badge/GitHub-ParsaEynali-181717?style=flat&logo=github&logoColor=white)](https://github.com/ParsaEynali)
+The only two ways to find me:
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-Parsabotcreator%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Parsabotcreator@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-ParsaEynali-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ParsaEynali)
+
+</div>
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=ParsaEynali&color=d4af37&style=flat-square&label=Profile+views)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
 
 ---
 
