@@ -10,6 +10,7 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 
 - 🔭 Currently building **[Aurum](https://github.com/ParsaEynali/Aurum)** — a luxury café & patisserie full-stack app
 - 🌱 Deep in **Flask, SQLAlchemy and vanilla JavaScript**
+- 🚀 Studying **Aerospace Engineering** and exploring **aerospace software**
 - 💬 Ask me about **Python, Telegram bots, or the perfect espresso**
 - ⚡ Fun fact: my best ideas arrive exactly when the espresso machine is warming up
 
