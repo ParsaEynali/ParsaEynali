@@ -47,7 +47,7 @@ Building things that live on the internet — full-stack web apps, Telegram bots
 
 <a href="https://github.com/ParsaEynali?tab=achievements">
   <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/yolo-default.png" alt="YOLO" width="96" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-bronze.png" alt="Pull Shark" width="96" />
+  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-default.png" alt="Pull Shark" width="96" />
   <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/quickdraw-default.png" alt="Quickdraw" width="96" />
 </a>
 
